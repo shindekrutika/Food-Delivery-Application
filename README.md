@@ -9,19 +9,3 @@ Ratings and reviews: A feature that allows customers to rate and review restaura
 Notifications: Push notifications to update customers on the status of their order, including estimated delivery time and any changes in the delivery process.
 Order history: A feature that allows customers to view their past orders and easily reorder their favorite items.
 Customer support: A support system to handle customer inquiries and complaints.
-
-![image_alt]()
-
-![image_alt]()
-
-![image_alt]()
-
-![image_alt]()
-
-![image_alt]()
-
-![image_alt]()
-
-![image_alt]()
-
-![image_alt]()
